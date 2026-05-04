@@ -1,0 +1,14 @@
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\bin\Debug\net10.0\piratinhaz.exe
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\bin\Debug\net10.0\piratinhaz.deps.json
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\bin\Debug\net10.0\piratinhaz.runtimeconfig.json
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\bin\Debug\net10.0\piratinhaz.dll
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\bin\Debug\net10.0\piratinhaz.pdb
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.AssemblyInfoInputs.cache
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.AssemblyInfo.cs
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.csproj.CoreCompileInputs.cache
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.dll
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\refint\piratinhaz.dll
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.pdb
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\piratinhaz.genruntimeconfig.cache
+C:\Users\LUCASANDRIESKIAMARAL\Downloads\piratas\piratinhaz\obj\Debug\net10.0\ref\piratinhaz.dll
